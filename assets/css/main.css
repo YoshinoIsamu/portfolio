@@ -360,7 +360,7 @@ section[id] { scroll-margin-top: 40px; }
 .pick-big .pick-pic { width: 58%; margin: 24px 0 24px 24px; border: 3px solid var(--ice); border-radius: 14px; }
 .pick-big .pick-name { font-size: 32px; }
 
-.hero-lead, .section h1, .section h2, .section h3, .section h4, .pick-body, .work-for, .work-what, .work-facts dd, .tool-lead, .tool-points, .flow-box, .design-hint, .design-idea, .design-notes, .say, .tile-say { word-break: auto-phrase; }
+.hero-lead, .section h1, .section h2, .section h3, .section h4, .pick-body, .work-for, .work-what, .work-facts dd, .tool-lead, .tool-points, .flow-box, .design-hint, .design-idea, .design-notes, .say, .tile-say {  }
 .works-intro { max-width: 720px; margin: 0 0 36px; }
 .works-intro b { display: block; font-size: 20px; }
 .work-top { padding-top: 104px; }
@@ -406,7 +406,7 @@ section[id] { scroll-margin-top: 40px; }
 .mcp-strip { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); overflow: hidden; border-radius: var(--radius); background: var(--navy); color: #fff; text-decoration: none; box-shadow: 0 8px 0 #141c30; }
 .mcp-strip.is-visible { transition: opacity .7s ease, transform .25s ease; }
 .mcp-strip.is-visible:hover, .mcp-strip.is-visible:focus-visible { transform: translateY(-6px); }
-.mcp-strip-body { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 12px; padding: 28px; word-break: auto-phrase; }
+.mcp-strip-body { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: 12px; padding: 28px;  }
 .mcp-strip strong { font-size: 25px; font-weight: 900; line-height: 1.45; }
 .mcp-strip .tool-badge { margin: 0; color: #26324f; }
 .mcp-strip .pick-more { margin: 4px 0 0; background: #fff; color: var(--navy); }
@@ -415,10 +415,10 @@ section[id] { scroll-margin-top: 40px; }
 .mcp { background: var(--navy); color: #fff; }
 .mcp .tool-badge { color: #26324f; }
 .mcp h2 { font-size: clamp(32px, 5vw, 50px); line-height: 1.3; }
-.mcp-lead { margin: 0 0 8px; font-size: clamp(18px, 2.2vw, 23px); font-weight: 900; line-height: 1.6; word-break: auto-phrase; }
+.mcp-lead { margin: 0 0 8px; font-size: clamp(18px, 2.2vw, 23px); font-weight: 900; line-height: 1.6;  }
 .mcp-lead + p { max-width: 760px; margin: 0; }
 .mcp-cols { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 36px; align-items: start; margin-top: 32px; }
-.mcp-chat { padding: 22px; border-radius: 18px; background: #eef6fb; color: var(--navy); word-break: auto-phrase; }
+.mcp-chat { padding: 22px; border-radius: 18px; background: #eef6fb; color: var(--navy);  }
 .mcp-chat small { display: block; font-size: 12px; font-weight: 900; }
 .mcp-me { width: fit-content; max-width: 86%; margin: 0 0 16px auto; padding: 10px 16px; border-radius: 16px 16px 4px 16px; background: var(--blue); color: #fff; }
 .mcp-steps { display: grid; gap: 4px; margin: 0 0 16px; padding: 0 0 0 4px; list-style: none; color: #4a5a74; font-size: 14px; }
@@ -426,7 +426,7 @@ section[id] { scroll-margin-top: 40px; }
 .mcp-ai { padding: 10px 16px 16px; border-radius: 16px 16px 16px 4px; background: #fff; }
 .mcp-ai img { display: block; width: 100%; height: auto; margin-top: 10px; border-radius: 10px; }
 .mcp-credit { margin: 14px 0 0; font-size: 12px; line-height: 1.7; opacity: .85; }
-.mcp-points { display: grid; gap: 18px; margin: 0 0 20px; padding: 0; list-style: none; line-height: 1.75; word-break: auto-phrase; }
+.mcp-points { display: grid; gap: 18px; margin: 0 0 20px; padding: 0; list-style: none; line-height: 1.75;  }
 .mcp-points b { display: block; color: #ffc27d; font-size: 18px; }
 .mcp-apps { margin: 0 0 12px; font-size: 14px; }
 @media (max-width: 760px) {
@@ -436,7 +436,13 @@ section[id] { scroll-margin-top: 40px; }
 }
 
 
-.howmade { margin-top: 32px; padding: 24px 28px; border-radius: var(--radius); background: #fff; border-left: 8px solid var(--blue); word-break: auto-phrase; }
+.howmade { margin-top: 32px; padding: 24px 28px; border-radius: var(--radius); background: #fff; border-left: 8px solid var(--blue);  }
 .howmade h3 { margin: 0 0 8px; font-size: 20px; }
 .howmade p { margin: 0; line-height: 1.9; }
 .design-by { margin: -6px 0 14px; font-size: 14px; }
+
+main { word-break: keep-all; overflow-wrap: anywhere; }
+main pre, .banner-lightbox { word-break: normal; }
+main h1, main h2, main h3, main h4, main li, .pick-body span, .work-for, .design-idea, .mcp-lead { text-wrap: balance; }
+main p, main dd { text-wrap: pretty; }
+@media (max-width: 760px) { .tile-say { font-size: 12px; } .tile-say > span { padding-left: 10px; padding-right: 8px; } }
