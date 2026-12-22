@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pipora（AIイラスト生成ツール） &#8211; ポートフォリオ</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="日本語で書くだけで絵ができる、AIイラスト生成ツール Pipora と、AIアプリから使える Pipora MCP。">
+<style id="wp-img-auto-sizes-contain-inline-css">
+img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
+</style>
+<style id="wp-block-library-inline-css">
+:root{--wp-block-synced-color:#7a00df;--wp-block-synced-color--rgb:122,0,223;--wp-bound-block-color:var(--wp-block-synced-color);--wp-editor-canvas-background:#ddd;--wp-admin-theme-color:#007cba;--wp-admin-theme-color--rgb:0,124,186;--wp-admin-theme-color-darker-10:#006ba1;--wp-admin-theme-color-darker-10--rgb:0,107,160.5;--wp-admin-theme-color-darker-20:#005a87;--wp-admin-theme-color-darker-20--rgb:0,90,135;--wp-admin-border-width-focus:2px}@media (min-resolution:192dpi){:root{--wp-admin-border-width-focus:1.5px}}.wp-element-button{cursor:pointer}:root .has-very-light-gray-background-color{background-color:#eee}:root .has-very-dark-gray-background-color{background-color:#313131}:root .has-very-light-gray-color{color:#eee}:root .has-very-dark-gray-color{color:#313131}:root .has-vivid-green-cyan-to-vivid-cyan-blue-gradient-background{background:linear-gradient(135deg,#00d084,#0693e3)}:root .has-purple-crush-gradient-background{background:linear-gradient(135deg,#34e2e4,#4721fb 50%,#ab1dfe)}:root .has-hazy-dawn-gradient-background{background:linear-gradient(135deg,#faaca8,#dad0ec)}:root .has-subdued-olive-gradient-background{background:linear-gradient(135deg,#fafae1,#67a671)}:root .has-atomic-cream-gradient-background{background:linear-gradient(135deg,#fdd79a,#004a59)}:root .has-nightshade-gradient-background{background:linear-gradient(135deg,#330968,#31cdcf)}:root .has-midnight-gradient-background{background:linear-gradient(135deg,#020381,#2874fc)}:root{--wp--preset--font-size--normal:16px;--wp--preset--font-size--huge:42px}.has-regular-font-size{font-size:1em}.has-larger-font-size{font-size:2.625em}.has-normal-font-size{font-size:var(--wp--preset--font-size--normal)}.has-huge-font-size{font-size:var(--wp--preset--font-size--huge)}:root .has-text-align-center{text-align:center}:root .has-text-align-left{text-align:left}:root .has-text-align-right{text-align:right}.has-fit-text{white-space:nowrap!important}#end-resizable-editor-section{display:none}.aligncenter{clear:both}.items-justified-left{justify-content:flex-start}.items-justified-center{justify-content:center}.items-justified-right{justify-content:flex-end}.items-justified-space-between{justify-content:space-between}.screen-reader-text{word-wrap:normal!important;border:0;clip-path:inset(50%);height:1px;margin:-1px;overflow:hidden;padding:0;position:absolute;width:1px;word-break:normal!important}.screen-reader-text:focus{background-color:#ddd;clip-path:none;color:#444;display:block;font-size:1em;height:auto;left:5px;line-height:normal;padding:15px 23px 14px;text-decoration:none;top:5px;width:auto;z-index:100000}html :where(.has-border-color){border-style:solid}html :where([style^=border-color],[style*=";border-color"],[style*="; border-color"]){border-style:solid}html :where([style^=border-top-color],[style*=";border-top-color"],[style*="; border-top-color"]){border-top-style:solid}html :where([style^=border-right-color],[style*=";border-right-color"],[style*="; border-right-color"]){border-right-style:solid}html :where([style^=border-bottom-color],[style*=";border-bottom-color"],[style*="; border-bottom-color"]){border-bottom-style:solid}html :where([style^=border-left-color],[style*=";border-left-color"],[style*="; border-left-color"]){border-left-style:solid}html :where([style^=border-width],[style*=";border-width"],[style*="; border-width"]){border-style:solid}html :where([style^=border-top-width],[style*=";border-top-width"],[style*="; border-top-width"]){border-top-style:solid}html :where([style^=border-right-width],[style*=";border-right-width"],[style*="; border-right-width"]){border-right-style:solid}html :where([style^=border-bottom-width],[style*=";border-bottom-width"],[style*="; border-bottom-width"]){border-bottom-style:solid}html :where([style^=border-left-width],[style*=";border-left-width"],[style*="; border-left-width"]){border-left-style:solid}html :where(img[class*=wp-image-]){height:auto;max-width:100%}:where(figure){margin:0 0 1em}html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:var(--wp-admin--admin-bar--height,0px)}@media screen and (max-width:600px){html :where(.is-position-sticky){--wp-admin--admin-bar--position-offset:0px}}
+</style>
+<style id="classic-theme-styles-inline-css">
+/*! This file is auto-generated */
+.wp-block-button__link{color:#fff;background-color:#32373c;border-radius:9999px;box-shadow:none;text-decoration:none;padding:calc(.667em + 2px) calc(1.333em + 2px);font-size:1.125em}.wp-block-file__button{background:#32373c;color:#fff;text-decoration:none}
+</style>
+<style id="global-styles-inline-css">
+:root{--wp--preset--aspect-ratio--square: 1;--wp--preset--aspect-ratio--4-3: 4/3;--wp--preset--aspect-ratio--3-4: 3/4;--wp--preset--aspect-ratio--3-2: 3/2;--wp--preset--aspect-ratio--2-3: 2/3;--wp--preset--aspect-ratio--16-9: 16/9;--wp--preset--aspect-ratio--9-16: 9/16;--wp--preset--color--black: #000000;--wp--preset--color--cyan-bluish-gray: #abb8c3;--wp--preset--color--white: #ffffff;--wp--preset--color--pale-pink: #f78da7;--wp--preset--color--vivid-red: #cf2e2e;--wp--preset--color--luminous-vivid-orange: #ff6900;--wp--preset--color--luminous-vivid-amber: #fcb900;--wp--preset--color--light-green-cyan: #7bdcb5;--wp--preset--color--vivid-green-cyan: #00d084;--wp--preset--color--pale-cyan-blue: #8ed1fc;--wp--preset--color--vivid-cyan-blue: #0693e3;--wp--preset--color--vivid-purple: #9b51e0;--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);--wp--preset--font-size--small: 13px;--wp--preset--font-size--medium: 20px;--wp--preset--font-size--large: 36px;--wp--preset--font-size--x-large: 42px;--wp--preset--spacing--20: 0.44rem;--wp--preset--spacing--30: 0.67rem;--wp--preset--spacing--40: 1rem;--wp--preset--spacing--50: 1.5rem;--wp--preset--spacing--60: 2.25rem;--wp--preset--spacing--70: 3.38rem;--wp--preset--spacing--80: 5.06rem;--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);}.wp-block-button{--wp--preset--dimension--25: 25%;--wp--preset--dimension--50: 50%;--wp--preset--dimension--75: 75%;--wp--preset--dimension--100: 100%;}:where(body) { margin: 0; }:where(.is-layout-flex){gap: 0.5em;}:where(.is-layout-grid){gap: 0.5em;}body .is-layout-flex{display: flex;}.is-layout-flex{flex-wrap: wrap;align-items: center;}.is-layout-flex > :is(*, div){margin: 0;}body .is-layout-grid{display: grid;}.is-layout-grid > :is(*, div){margin: 0;}body{padding-top: 0px;padding-right: 0px;padding-bottom: 0px;padding-left: 0px;}:root :where(.wp-element-button, .wp-block-button__link){background-color: #32373c;border-width: 0;color: #fff;font-family: inherit;font-size: inherit;font-style: inherit;font-weight: inherit;letter-spacing: inherit;line-height: inherit;padding-top: calc(0.667em + 2px);padding-right: calc(1.333em + 2px);padding-bottom: calc(0.667em + 2px);padding-left: calc(1.333em + 2px);text-decoration: none;text-transform: inherit;}.has-black-color{color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-color{color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-color{color: var(--wp--preset--color--white) !important;}.has-pale-pink-color{color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-color{color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-color{color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-color{color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-color{color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-color{color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-color{color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-color{color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-color{color: var(--wp--preset--color--vivid-purple) !important;}.has-black-background-color{background-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-background-color{background-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-background-color{background-color: var(--wp--preset--color--white) !important;}.has-pale-pink-background-color{background-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-background-color{background-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-background-color{background-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-background-color{background-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-background-color{background-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-background-color{background-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-background-color{background-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-background-color{background-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-background-color{background-color: var(--wp--preset--color--vivid-purple) !important;}.has-black-border-color{border-color: var(--wp--preset--color--black) !important;}.has-cyan-bluish-gray-border-color{border-color: var(--wp--preset--color--cyan-bluish-gray) !important;}.has-white-border-color{border-color: var(--wp--preset--color--white) !important;}.has-pale-pink-border-color{border-color: var(--wp--preset--color--pale-pink) !important;}.has-vivid-red-border-color{border-color: var(--wp--preset--color--vivid-red) !important;}.has-luminous-vivid-orange-border-color{border-color: var(--wp--preset--color--luminous-vivid-orange) !important;}.has-luminous-vivid-amber-border-color{border-color: var(--wp--preset--color--luminous-vivid-amber) !important;}.has-light-green-cyan-border-color{border-color: var(--wp--preset--color--light-green-cyan) !important;}.has-vivid-green-cyan-border-color{border-color: var(--wp--preset--color--vivid-green-cyan) !important;}.has-pale-cyan-blue-border-color{border-color: var(--wp--preset--color--pale-cyan-blue) !important;}.has-vivid-cyan-blue-border-color{border-color: var(--wp--preset--color--vivid-cyan-blue) !important;}.has-vivid-purple-border-color{border-color: var(--wp--preset--color--vivid-purple) !important;}.has-vivid-cyan-blue-to-vivid-purple-gradient-background{background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important;}.has-light-green-cyan-to-vivid-green-cyan-gradient-background{background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important;}.has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important;}.has-luminous-vivid-orange-to-vivid-red-gradient-background{background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important;}.has-very-light-gray-to-cyan-bluish-gray-gradient-background{background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important;}.has-cool-to-warm-spectrum-gradient-background{background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important;}.has-blush-light-purple-gradient-background{background: var(--wp--preset--gradient--blush-light-purple) !important;}.has-blush-bordeaux-gradient-background{background: var(--wp--preset--gradient--blush-bordeaux) !important;}.has-luminous-dusk-gradient-background{background: var(--wp--preset--gradient--luminous-dusk) !important;}.has-pale-ocean-gradient-background{background: var(--wp--preset--gradient--pale-ocean) !important;}.has-electric-grass-gradient-background{background: var(--wp--preset--gradient--electric-grass) !important;}.has-midnight-gradient-background{background: var(--wp--preset--gradient--midnight) !important;}.has-small-font-size{font-size: var(--wp--preset--font-size--small) !important;}.has-medium-font-size{font-size: var(--wp--preset--font-size--medium) !important;}.has-large-font-size{font-size: var(--wp--preset--font-size--large) !important;}.has-x-large-font-size{font-size: var(--wp--preset--font-size--x-large) !important;}
+</style>
+<link rel='stylesheet' id='penguin-main-css' href='../assets/css/main.css?ver=1797912448' media='all' />
+<link rel="icon" href="../assets/img/favicon/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="../assets/img/favicon/icon-192.png" sizes="192x192">
+<link rel="apple-touch-icon" href="../assets/img/favicon/apple-touch-icon.png">
+</head>
+<body class="wp-singular page-template-default page page-id-37 wp-theme-penguin-portfolio">
+<div id="loader" aria-hidden="true">
+  <img class="loader-penguin" src="../assets/img/penguin-silhouette.png" alt="">
+  <p class="loader-text">よみこみちゅう…</p>
+</div>
+<noscript><style>#loader{display:none}</style></noscript>
+<script>/* よみこみ画面は、最初に開いたときの 1 回だけ */
+try { if (sessionStorage.getItem('seen')) { document.getElementById('loader').remove(); document.body.classList.add('is-loaded'); } sessionStorage.setItem('seen', '1'); } catch (e) {}</script>
+<header class="site-header">
+  <a class="site-title" href="../">ポートフォリオ</a>
+  <button class="nav-toggle" aria-label="メニュー" aria-expanded="false"><span></span><span></span><span></span></button>
+  <nav class="site-nav">
+    <ul class="nav-list"><li><a href="../#works">代表作</a></li><li><a href="../#banners">バナー</a></li><li><a href="../#mina">3Dモデル</a></li></ul>  </nav>
+</header>
+<main>
+  <section class="section work-top">
+    <div class="section-inner">
+      <a class="work-back" href="../#works">← 代表作にもどる</a>
+      <p class="tool-badge">BOOTHで販売中</p>
+      <h1><small>AIイラスト生成ツール</small>Pipora（ピポラ）</h1>
+      <p class="work-for">AIで絵を描きたいのに、英語や難しい設定で止まってしまう人へ。</p>
+      <p class="work-what">日本語で書くだけで、自分のパソコンの中でイラストができます。</p>
+      <div class="tool work-grid">
+          <div class="tool-media">
+    <img class="tool-main" src="../assets/img/pipora-1.jpg" alt="Pipora の画面。日本語で書いた絵ができたところ">
+    <div class="tool-thumbs">
+            <button type="button" class="is-on" data-src="../assets/img/pipora-1.jpg" data-alt="Pipora の画面。日本語で書いた絵ができたところ" aria-label="Pipora の画面。日本語で書いた絵ができたところを大きく見る"><img src="../assets/img/pipora-1.jpg" alt="" loading="lazy"></button>
+            <button type="button" data-src="../assets/img/pipora-2.jpg" data-alt="Pipora のはじまりの画面" aria-label="Pipora のはじまりの画面を大きく見る"><img src="../assets/img/pipora-2.jpg" alt="" loading="lazy"></button>
+            <button type="button" data-src="../assets/img/pipora-3.jpg" data-alt="日本語とタグを結びつける「タグ辞書」" aria-label="日本語とタグを結びつける「タグ辞書」を大きく見る"><img src="../assets/img/pipora-3.jpg" alt="" loading="lazy"></button>
+          </div>
+  </div>
+        <div>
+          <dl class="work-facts"><div><dt>作った範囲</dt><dd>企画、設計、画面、AIの組みこみ、ライセンス認証、AIアプリとつなぐMCP、説明書、販売ページ</dd></div><div><dt>できること</dt><dd>日本語からの生成、部分修正、背景の透明化、4枚のバリエーション、日本語とタグの辞書</dd></div><div><dt>使った技術</dt><dd>Python（FastAPI）、JavaScript、Stable Diffusion、llama.cpp、SQLite、MCP、Google Apps Script</dd></div><div><dt>今の状態</dt><dd>BOOTHで販売中（バージョン 3.1）。無料の体験版もあります</dd></div></dl>
+            <p class="tile-say"><img src="../assets/img/favicon/icon-192.png" alt="" width="28" height="28"><span>日本語で書くだけだよ。ぼくにもできた！</span></p>
+            <a class="button shop" href="https://aishop-yyitp.booth.pm/items/8700399" target="_blank" rel="noopener">BOOTHで Pipora を見る<span aria-hidden="true"> ↗</span><span class="sr">（新しいタブで開く）</span></a>
+        </div>
+      </div>
+          </div>
+  </section>
+    <section class="section mcp" id="mcp">
+    <div class="section-inner">
+      <p class="tool-badge">無料の追加ツール</p>
+      <h2>Pipora MCP</h2>
+      <p class="mcp-lead">「描いて」と頼むだけ。AIがPiporaを動かして、絵を作ります。</p>
+      <p>MCPは、AIアプリに「道具」をわたすための共通のつなぎ方です。Piporaの機能を25個の道具にして、ClaudeなどのAIアプリから使えるようにしました。</p>
+      <div class="mcp-cols">
+        <div class="mcp-chat" role="group" aria-label="やりとりのイメージ">
+          <p class="mcp-me"><small>あなた</small>海辺に5人並べて描いて。髪と服は、1人ずつ赤・オレンジ・緑・青・紫で。</p>
+          <ul class="mcp-steps">
+            <li>作り方の手引きを読む</li>
+            <li>5人の場所を決めて、図で確かめる</li>
+            <li>Piporaを動かして、絵を作る</li>
+            <li>できた絵を見て、頼みどおりか確かめる</li>
+          </ul>
+          <div class="mcp-ai"><small>AI</small>できました！5人とも、色を分けて描けています。
+            <img src="../assets/img/mcp-five.jpg" alt="髪と服の色がちがう5人が、海辺に並んでいる絵" width="1200" height="500" loading="lazy">
+          </div>
+          <p class="mcp-credit">やりとりはイメージです。絵は、Pipora MCP で実際に作った見本です（絵のモデル: One obsession v23 ／ 作者 maxfeifei8 さん）</p>
+        </div>
+        <div>
+          <ul class="mcp-points">
+            <li><b>考えるのも、確かめるのもAI</b>英語のタグ、モデル選び、人の配置までAIが決めます。できた絵を見て、ちがえば作り直します。</li>
+            <li><b>人ごとに描き分ける</b>髪や服の色が混ざらないように、1人ずつ場所を分けて指定できます。</li>
+            <li><b>まとめて作る</b>頼むとすぐ返事が来て、作るのは裏で続きます。待っている間もAIと話せます。</li>
+            <li><b>開いていなくても動く</b>Piporaを自動で起動して、使わなくなったら自分で止まります。</li>
+          </ul>
+          <p class="mcp-apps">使えるAIアプリ: Claude Desktop、Claude Code、Codex CLI、Gemini CLI、opencode など</p>
+            <a class="button shop" href="https://aishop-yyitp.booth.pm/items/8995989" target="_blank" rel="noopener">BOOTHで Pipora MCP を見る<span aria-hidden="true"> ↗</span><span class="sr">（新しいタブで開く）</span></a>
+          <p class="mcp-credit">使うには Pipora 本体が必要です。AIに頼んだ文章と、AIが確かめるために見た絵は、そのAIの会社に送られます。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="section section-ice" id="movie">
+    <div class="section-inner">
+      <h2>動画で見る</h2>
+      <div class="work-videos n1">
+                <figure>
+          <video controls preload="none" playsinline poster="../assets/video/pipora-intro.jpg"><source src="../assets/video/pipora-intro.mp4?v=2" type="video/mp4"></video>
+          <figcaption><b>しょうかい動画</b>（約3分40秒）<small>VOICEVOX:春日部つむぎ</small></figcaption>
+        </figure>
+              </div>
+    </div>
+  </section>
+  <section class="section" id="design">
+    <div class="section-inner">
+      <h2>設計図</h2>
+          <p class="design-idea"><span>大事にしていること</span>「自分のパソコンで動いた」で終わらせない。買った人が困らない所まで作る。</p>
+    <p class="design-by">AIと相談しながら作った設計です。</p>
+    <ul class="design-legend" aria-label="図の色の意味"><li class="k-man">人</li><li class="k-ai">AI</li><li class="k-prog">プログラム</li><li class="k-guard">安全チェック</li><li class="k-data">データ</li></ul>
+  <details class="design design-fold" open>
+    <summary><span class="design-name">日本語から絵ができるまで</span></summary>
+      <div class="design-cols">
+                <ol class="flow">
+                    <li class="flow-row">
+                        <div class="flow-box k-man"><small>人</small><b>日本語で書く</b><span>「夕暮れの教室に立つ女の子」</span></div>
+                      </li>
+                    <li class="flow-row">
+                        <div class="flow-box k-ai"><small>AI</small><b>4つに分けて英語のタグにする</b><span>見た目・ポーズ・場面・カメラ</span></div>
+                      </li>
+                    <li class="flow-row">
+                        <div class="flow-box k-prog"><small>プログラム</small><b>辞書で本物のタグを引く</b><span>設定で切りかえ。言葉を割るのはAI、名前は辞書</span></div>
+                      </li>
+                    <li class="flow-row">
+                        <div class="flow-box k-guard"><small>安全チェック</small><b>答えを検査する</b><span>形がこわれていないか、日本語が残っていないか。だめならやり直し</span></div>
+                      </li>
+                    <li class="flow-row">
+                        <div class="flow-box k-prog"><small>プログラム</small><b>絵を作る</b><span>画像生成エンジン（パソコンの中で動く）</span></div>
+                      </li>
+                    <li class="flow-row">
+                        <div class="flow-box k-data"><small>データ</small><b>残したい絵を保存</b><span>タグと設定もいっしょに</span></div>
+                      </li>
+                  </ol>
+                <div class="design-notes">
+          <h5>困ること → どうしたか</h5>
+          <dl><div><dt>AIは、ありそうなだけのタグを作る</dt><dd>測ると、AIが直接書いたタグは107個のうち50個しか実在しなかった。名前は覚えさせず、辞書で引けるようにした。</dd></div><div><dt>失敗したのに、それらしい絵が出てくる</dt><dd>いちばん困る失敗。文章をうまく変換できなかったら、絵を作らずに止めて、理由と次にできることを出す。</dd></div><div><dt>「同じ子を別の角度で」が、別人になる</dt><dd>文章を4つに分けたので、カメラの所だけを差しかえられる。</dd></div><div><dt>絵を作っているあいだ、画面が固まる</dt><dd>処理の分け方を直して、別の操作への返事が 2.51秒 → 0.02秒 になった。中止ボタンもすぐ効く。</dd></div></dl>
+                  </div>
+      </div>
+  </details>
+    <details class="design design-fold">
+    <summary><span class="design-name">AIアプリから絵ができるまで（Pipora MCP）</span></summary>
+      <div class="design-cols">
+                <ol class="flow">
+                    <li class="flow-row">
+                        <div class="flow-box k-man"><small>人</small><b>AIアプリに頼む</b><span>「5人並べて描いて」</span></div>
+                      </li>
+                    <li class="flow-row">
+                        <div class="flow-box k-ai"><small>AI</small><b>作り方を考える</b><span>英語のタグ・モデル・人の配置</span></div>
+                      </li>
+                    <li class="flow-row">
+                        <div class="flow-box k-guard"><small>安全チェック</small><b>指定を検査する</b><span>名前や数字がおかしければ、作らずに理由を返す</span></div>
+                      </li>
+                    <li class="flow-row">
+                        <div class="flow-box k-prog"><small>プログラム</small><b>Piporaを動かす</b><span>開いていなければ、窓を出さずに起動</span></div>
+                      </li>
+                    <li class="flow-row">
+                        <div class="flow-box k-ai"><small>AI</small><b>できた絵を確かめる</b><span>絵と、作ったときの設定を見る。ちがえば作り直す</span></div>
+                      </li>
+                    <li class="flow-row">
+                        <div class="flow-box k-data"><small>データ</small><b>フォルダに保存</b><span>同じ設定で、もう一度作れる</span></div>
+                      </li>
+                  </ol>
+                <div class="design-notes">
+          <h5>困ること → どうしたか</h5>
+          <dl><div><dt>AIが、人の配置を失敗する</dt><dd>3人をすき間なく並べると、3回中3回とも失敗。すき間を空けると、3回とも成功した。測った結果を手引きにして、AIが読めるようにした。</dd></div><div><dt>AIが、モデルの名前をまちがえる</dt><dd>似た物で勝手に作らない。近い候補を返して、AIに選び直してもらう。</dd></div><div><dt>画面で作った絵と、ちがう絵になる</dt><dd>MCP専用の作り方は用意せず、画面と同じ処理を通す。</dd></div><div><dt>100枚頼むと、AIがずっと待たされる</dt><dd>すぐに返事をして、裏で1枚ずつ作る。途中で止めても、できた分は残る。</dd></div><div><dt>MCPを使えば、認証をすり抜けられる</dt><dd>認証はPipora本体の側で確かめる。だから、どこから頼んでも同じ。</dd></div></dl>
+                  </div>
+      </div>
+  </details>
+    <details class="design design-fold">
+    <summary><span class="design-name">ライセンス認証（コピー対策）</span></summary>
+      <div class="design-cols">
+                <ol class="flow">
+                    <li class="flow-row">
+                        <div class="flow-box k-man"><small>人</small><b>注文番号を入れる</b><span>最初の1回だけ</span></div>
+                      </li>
+                    <li class="flow-row">
+                        <div class="flow-box k-prog"><small>プログラム</small><b>窓口に送る</b><span>注文番号と、パソコンの目印（元の番号は送らない）</span></div>
+                      </li>
+                    <li class="flow-row">
+                        <div class="flow-box k-guard"><small>安全チェック</small><b>窓口で確かめる</b><span>本当に買った番号か。1つの注文で2台まで</span></div>
+                      </li>
+                    <li class="flow-row">
+                        <div class="flow-box k-guard"><small>安全チェック</small><b>「秘密の鍵」で署名する</b><span>鍵があるのは作った側だけ</span></div>
+                      </li>
+                    <li class="flow-row">
+                        <div class="flow-box k-guard"><small>安全チェック</small><b>「公開の鍵」で確かめる</b><span>アプリは本物か見分けられるが、作ることはできない</span></div>
+                      </li>
+                    <li class="flow-row">
+                        <div class="flow-box k-data"><small>データ</small><b>認証ずみとして保存</b><span>次の起動からは通信なし。毎回、パソコンの中で確かめる</span></div>
+                      </li>
+                  </ol>
+                <div class="design-notes">
+          <h5>困ること → どうしたか</h5>
+          <dl><div><dt>アプリから鍵を抜かれたら、偽物を作り放題</dt><dd>最初の作りは「作る」と「確かめる」が同じ鍵で、試したら0.1秒で抜けた。公開鍵方式（RSA）に作り直して、抜かれても偽物は作れないようにした。</dd></div><div><dt>フォルダごと、友だちにコピーされる</dt><dd>認証はパソコンの目印と結びついている。コピーした先では、そのままでは使えない。</dd></div><div><dt>メモリを足しただけで「別のパソコン」と言われる</dt><dd>部品を替えても変わらない目印を選んだ。守りを固めすぎて、買った人を困らせないため。</dd></div><div><dt>2台が同時に認証すると、記録が消える</dt><dd>窓口は1件ずつ順番に処理する。</dd></div><div><dt>ネットにつなげない人、窓口が止まったとき</dt><dd>手作業でライセンスを出せる道を残してある。</dd></div></dl>
+          <p class="design-after">コピーを100%防ぐことはできない。だから「簡単には広まらない」と「正しく買った人が困らない」の両方で決めている。</p>        </div>
+      </div>
+  </details>
+    <details class="design design-fold">
+    <summary><span class="design-name">体験版と回数券の枚数</span></summary>
+      <div class="design-cols">
+                <ol class="flow">
+                    <li class="flow-row">
+                        <div class="flow-box k-man"><small>人</small><b>「絵を作る」を押す</b></div>
+                      </li>
+                    <li class="flow-row">
+                        <div class="flow-box k-guard"><small>安全チェック</small><b>作る前に、窓口で枚数を引く</b><span>残りがなければ、ここで止まる</span></div>
+                      </li>
+                    <li class="flow-row">
+                        <div class="flow-box k-prog"><small>プログラム</small><b>絵を作る</b></div>
+                      </li>
+                    <li class="flow-row is-side n2">
+                        <div class="flow-box k-prog"><small>プログラム</small><b>成功</b><span>そのまま</span></div>
+                        <div class="flow-box k-prog"><small>プログラム</small><b>失敗・中止</b><span>作れなかった分を戻す</span></div>
+                      </li>
+                    <li class="flow-row">
+                        <div class="flow-box k-data"><small>データ</small><b>増えた・減ったを全部記録</b><span>「なぜこの残り枚数か」を後から説明できる</span></div>
+                      </li>
+                  </ol>
+                <div class="design-notes">
+          <h5>困ること → どうしたか</h5>
+          <dl><div><dt>パソコンの中の数字を書きかえられる</dt><dd>本当の残り枚数は窓口が持つ。アプリの数字は表示用の控え。</dd></div><div><dt>絵が出た瞬間にアプリを閉じて、枚数をごまかす</dt><dd>「作った後」ではなく「作る前」に数える。</dd></div><div><dt>体験版の窓口が止まると、買った人まで巻きぞえ</dt><dd>認証の窓口とは、場所もデータも分けた。</dd></div></dl>
+                  </div>
+      </div>
+  </details>
+    <details class="design design-fold">
+    <summary><span class="design-name">買った人のデータを守る</span></summary>
+      <div class="design-cols">
+                <ol class="flow">
+                    <li class="flow-row">
+                        <div class="flow-box k-man"><small>人</small><b>アプリを閉じる</b></div>
+                      </li>
+                    <li class="flow-row is-side n2">
+                        <div class="flow-box k-data"><small>データ</small><b>アプリの中に控え</b><span>設定をまちがえたとき、前に戻す用</span></div>
+                        <div class="flow-box k-data"><small>データ</small><b>アプリの外に控え</b><span>フォルダごと消してしまったとき用</span></div>
+                      </li>
+                    <li class="flow-row">
+                        <div class="flow-box k-man"><small>人</small><b>新しい版を入れる</b></div>
+                      </li>
+                    <li class="flow-row">
+                        <div class="flow-box k-guard"><small>安全チェック</small><b>起動のときに点検</b><span>グラフィックボード・空き容量・モデルなど</span></div>
+                      </li>
+                    <li class="flow-row">
+                        <div class="flow-box k-prog"><small>プログラム</small><b>前と同じ設定で使える</b></div>
+                      </li>
+                  </ol>
+                <div class="design-notes">
+          <h5>困ること → どうしたか</h5>
+          <dl><div><dt>更新のとき、フォルダを消して入れ直す人がいる</dt><dd>中の控えも一緒に消えてしまう。だから、フォルダの外にも写しておく。</dd></div><div><dt>「何も起きない」がいちばん困る</dt><dd>足りない物があれば、起動のときに先に知らせて、何をすればいいかまで出す。</dd></div><div><dt>開いていた別のサイトから、勝手に操作される</dt><dd>アプリ自身の画面からの命令かを確かめて、よそのページからの命令は断る。</dd></div><div><dt>Pythonなどの準備で、使う前にあきらめる</dt><dd>必要な物は同梱した。買った人が入れるのは、AIのモデルだけ。</dd></div></dl>
+                  </div>
+      </div>
+  </details>
+            </div>
+  </section>
+  <section class="section section-ice">
+    <div class="section-inner">
+      <h2>ほかの作品も見る</h2>
+      <div class="picks picks-next">  <a class="pick reveal" href="../avatar/">
+    <img class="pick-pic" src="../assets/img/avatar-1.jpg" alt="しゃべるアバターの画面。商品の質問に、表を調べて答えたところ" loading="lazy">
+    <span class="pick-body">
+      <span class="tool-badge">動くデモ</span>
+      <strong class="pick-name"><small>お店の案内係</small>しゃべるアバター</strong>
+      <span class="pick-for">商品の質問や問い合わせに、いつでも答えてほしいお店へ。</span>
+      <span class="pick-what">話しかけると、キャラが声と表情で答えます。お店の資料を読んで案内します。</span>
+      <span class="pick-points"><span>商品の表を調べてから答える</span><span>ない商品は「ない」と言う</span><span>問い合わせを記録し、電話番号は伏せ字に</span></span>
+      <span class="pick-more">くわしく見る</span>
+    </span>
+  </a>
+  <a class="pick reveal" href="../airtrade/">
+    <img class="pick-pic" src="../assets/img/quant-1.jpg" alt="エアトレの画面。資産の推移と、口座ごとの金額" loading="lazy">
+    <span class="pick-body">
+      <span class="tool-badge">仮のお金で実験中</span>
+      <strong class="pick-name"><small>株価予想ツール</small>エアトレ</strong>
+      <span class="pick-for">「AIで株は当たるのか？」を、本物のお金を使わずに確かめる。</span>
+      <span class="pick-what">AIが毎日「買う・見送る」を決めて、仮のお金で売買します。まだ勝ててはいません。</span>
+      <span class="pick-points"><span>値動き・業種・会社の数字・海外の指数を見る</span><span>「AIあり」と「AIなし」を同じ条件で比べる</span><span>成績が本物かを疑う「嘘発見器」つき</span></span>
+      <span class="pick-more">くわしく見る</span>
+    </span>
+  </a>
+</div>
+    </div>
+  </section>
+  </main>
+<footer class="site-footer">
+  <p>© 2026 ポートフォリオ</p>
+</footer>
+<script id="penguin-main-js" src="../assets/js/main.js?ver=1793076847"></script>
+</body>
+</html>
